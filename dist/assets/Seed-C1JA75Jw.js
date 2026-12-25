@@ -1,0 +1,1 @@
+import{Q as e,ha as t,mi as n}from"./store-DK7X0F8t.js";import{c as r,o as i,s as a}from"./helper-BAFo4UF0.js";var o=()=>(e(`manage.sidemenu.seed_tasks`),t(n,{w:`$full`,alignItems:`start`,spacing:`$4`,get children(){return[t(r,{type:`seed_generate`,get nameAnalyzer(){return i()}}),t(r,{type:`seed_save`,get nameAnalyzer(){return a()}})]}}));export{o as default};
